@@ -290,7 +290,7 @@ window.COURSE = {
       title: "Listening", sub: "ฝึกฟังแยกตาม Part 1–4 พร้อมเสียง บทพูด และเฉลย",
       groups: [
         { name: "Part 1 Photographs", week: 2, practice: [{ title: "Week 2 · Part 1 Photographs (12 ข้อ)", href: "practice/#/practice/week-02-part1" }] },
-        { name: "Part 2 Question–Response", week: 3, practice: [] },
+        { name: "Part 2 Question–Response", week: 3, practice: [{ title: "Week 3 · Part 2 Wh- Questions (12 ข้อ)", href: "practice/#/practice/week-03-part2" }] },
         { name: "Part 3 Conversations", week: 5, practice: [] },
         { name: "Part 4 Talks", week: 9, practice: [] }
       ]
@@ -298,7 +298,11 @@ window.COURSE = {
     reading: {
       title: "Reading & Grammar", sub: "ฝึกแยกตาม Part 5–7",
       groups: [
-        { name: "Part 5 Incomplete Sentences", week: 2, practice: [{ title: "Week 2 · Part 5 Word Form (30 ข้อ)", href: "practice/#/practice/week-02-part5" }] },
+        { name: "Part 5 Incomplete Sentences", week: 2, practice: [
+          { title: "Week 2 · Part 5 Word Form (30 ข้อ)", href: "practice/#/practice/week-02-part5" },
+          { title: "Week 3 · Part 5 Verb Tenses (30 ข้อ)", href: "practice/#/practice/week-03-part5" },
+          { title: "Week 3 · คำศัพท์แบบ Part 5 (10 ข้อ)", href: "practice/#/practice/week-03-vocab" }
+        ] },
         { name: "Part 6 Text Completion", week: 6, practice: [] },
         { name: "Part 7 Single Passages", week: 7, practice: [] },
         { name: "Part 7 Multiple Passages", week: 11, practice: [] }
@@ -315,7 +319,7 @@ window.COURSE = {
     quizzes: {
       title: "Quizzes", sub: "แบบทดสอบย่อยรายสัปดาห์ (ทำผ่านลิงก์ที่อาจารย์แจ้งในชั้นเรียน)",
       groups: [
-        { name: "Quiz 1 — Part 2 + Verb Tenses", week: 3, practice: [] },
+        { name: "Quiz 1 — Part 1–2 + Word Form + Verb Tenses + คำศัพท์ (สอบในคาบ พฤหัสบดี 17 ธ.ค. 2569)", week: 3, practice: [] },
         { name: "Quiz 2 — Part 3 + Verb Patterns", week: 5, practice: [] },
         { name: "Quiz 3 — Mini Mock (L 20 + R 20)", week: 7, practice: [] },
         { name: "Quiz 4 — Part 4 + Conditionals & Relative Clauses", week: 10, practice: [] }
@@ -333,7 +337,13 @@ window.COURSE = {
         { name: "หนังสือเทคนิคทำข้อสอบ — Grammar & Reading", week: null, practice: [] },
         { name: "หนังสือเทคนิคทำข้อสอบ — Listening", week: null, practice: [] },
         { name: "หนังสือเทคนิคทำข้อสอบ — Writing", week: null, practice: [] },
-        { name: "Handout รายสัปดาห์", week: null, practice: [] }
+        { name: "Handout / ใบงาน / สไลด์ รายสัปดาห์", week: null, practice: [
+          { title: "Week 1 · สไลด์ แนะนำรายวิชา TOEIC และ CEFR (.pptx)", href: "docs/week-01/Week01_Intro_TOEIC_CEFR.pptx" },
+          { title: "Week 2 · Handout: Part 1 Photographs + Word Form (.docx)", href: "docs/week-02/Week02_Handout_Part1_Photographs_Part5_WordForm.docx" },
+          { title: "Week 2 · ใบงาน (.docx)", href: "docs/week-02/Week02_Worksheet_Part1_Photographs_Part5_WordForm.docx" },
+          { title: "Week 2 · สไลด์ (.pptx)", href: "docs/week-02/Week02_Part1_Photographs_Part5_WordForm.pptx" },
+          { title: "Week 3 · Handout: Part 2 Wh- Questions + Verb Tenses + คำศัพท์ (.docx)", href: "docs/week-03/Week03_Handout_Part2_WhQuestions_Part5_VerbTenses.docx" }
+        ] }
       ]
     }
   }
