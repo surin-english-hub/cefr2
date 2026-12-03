@@ -47,6 +47,9 @@ jobs:
       - name: สร้างไฟล์เสียงที่เพิ่ม/แก้ไข
         run: python practice/scripts/build_audio.py ${{ inputs.force && '--force' || '' }}
 
+      - name: สร้างไฟล์เสียงการ์ดคำศัพท์ (vocab.html)
+        run: python practice/scripts/build_vocab_audio.py ${{ inputs.force && '--force' || '' }}
+
       - name: บันทึกไฟล์เสียงกลับเข้า repository
         run: |
           git config user.name "github-actions[bot]"
