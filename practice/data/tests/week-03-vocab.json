@@ -1,0 +1,141 @@
+{
+  "id": "week-03-vocab",
+  "title": "Week 3 · Vocabulary (Part 5 style)",
+  "description": "คำศัพท์ประจำสัปดาห์ 20 คำในประโยคใหม่ (10 ข้อ · CLO 3)",
+  "level": "A2–B1",
+  "timeLimitMinutes": 7,
+  "sections": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary (Part 5 style)",
+      "instructions": "เลือกคำที่เหมาะสมที่สุดเติมในช่องว่าง",
+      "groups": [
+        {
+          "id": "vocab-mc",
+          "questions": [
+            {
+              "id": "V-1",
+              "prompt": "Guests can take the free _______ from the hotel to the city center.",
+              "options": [
+                "invoice",
+                "shuttle bus",
+                "budget",
+                "proposal"
+              ],
+              "answer": 1,
+              "explanation": "[ง่าย] (B) ถูก: take the shuttle bus = ขึ้นรถรับส่ง / ตัวลวง: A, C, D เป็นเอกสารหรือเงิน ใช้กับ take … from the hotel ไม่ได้"
+            },
+            {
+              "id": "V-2",
+              "prompt": "Please send the _______ to our accounting department for payment.",
+              "options": [
+                "branch",
+                "session",
+                "warehouse",
+                "invoice"
+              ],
+              "answer": 3,
+              "explanation": "[ง่าย] (D) ถูก: invoice ส่งไปฝ่ายบัญชีเพื่อจ่ายเงิน / ตัวลวง: A, B, C ส่งไปให้จ่ายเงินไม่ได้"
+            },
+            {
+              "id": "V-3",
+              "prompt": "Over 500 people are expected to attend the medical _______ in Khon Kaen.",
+              "options": [
+                "conference",
+                "shipment",
+                "quarter",
+                "client"
+              ],
+              "answer": 0,
+              "explanation": "[ง่าย] (A) ถูก: attend a conference / ตัวลวง: B, C, D ใช้กับ attend ไม่ได้"
+            },
+            {
+              "id": "V-4",
+              "prompt": "Ms. Fatima will _______ the new accounting software on all office computers.",
+              "options": [
+                "increase",
+                "attend",
+                "install",
+                "charge"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: install software / ตัวลวง: A ใช้กับจำนวน / B ใช้กับงานหรือการประชุม / D ใช้กับเงินหรือแบตเตอรี่"
+            },
+            {
+              "id": "V-5",
+              "prompt": "The _______ of office chairs will arrive at the warehouse on Friday.",
+              "options": [
+                "shipment",
+                "proposal",
+                "security desk",
+                "session"
+              ],
+              "answer": 0,
+              "explanation": "[ง่าย] (A) ถูก: a shipment of + สินค้า = สินค้าล็อตหนึ่ง / ตัวลวง: B, C, D มาส่งที่โกดังไม่ได้"
+            },
+            {
+              "id": "V-6",
+              "prompt": "Our team leader asked us to _______ the customer survey by the end of the day.",
+              "options": [
+                "install",
+                "complete",
+                "increase",
+                "prefer"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: complete a survey = ทำแบบสำรวจให้เสร็จ / ตัวลวง: A ใช้กับอุปกรณ์ / C ใช้กับจำนวน / D ไม่เข้ากับ by the end of the day"
+            },
+            {
+              "id": "V-7",
+              "prompt": "The sales team held a two-hour training _______ on the new products.",
+              "options": [
+                "branch",
+                "quarter",
+                "session",
+                "budget"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: training session / ตัวลวง: A, B, D ใช้คู่กับ training และ two-hour ไม่ได้"
+            },
+            {
+              "id": "V-8",
+              "prompt": "The number of online orders has increased _______ 20 percent this month.",
+              "options": [
+                "in",
+                "at",
+                "with",
+                "by"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: increase by + ตัวเลข = เพิ่มขึ้นเท่ากับ / ตัวลวง: A ใช้ใน an increase in sales / B, C ไม่ใช้กับ increase"
+            },
+            {
+              "id": "V-9",
+              "prompt": "Thanks to the new advertising campaign, there has been a sharp _______ in sales.",
+              "options": [
+                "increase",
+                "increased",
+                "increasing",
+                "increasingly"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: a sharp + noun → increase (n.) / ตัวลวง: B, C ไม่ใช่ noun / D adverb ข้อนี้ยากเพราะทั้ง 4 ตัวเลือกมาจากรากเดียวกัน"
+            },
+            {
+              "id": "V-10",
+              "prompt": "Hassan submitted a _______ to reduce delivery costs by using a new shipping company.",
+              "options": [
+                "quarter",
+                "warehouse",
+                "proposal",
+                "client"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: submit a proposal = ยื่นข้อเสนอ และ to reduce … บอกว่าข้อเสนอเรื่องอะไร / ตัวลวง: A, B, D ยื่นไม่ได้"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

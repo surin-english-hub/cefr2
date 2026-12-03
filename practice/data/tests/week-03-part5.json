@@ -1,0 +1,381 @@
+{
+  "id": "week-03-part5",
+  "title": "Week 3 · Part 5 Verb Tenses",
+  "description": "เลือก tense ที่ถูกต้องจาก signal words และบริบทเวลา (30 ข้อ · CLO 2, 3)",
+  "level": "A2–B1",
+  "timeLimitMinutes": 20,
+  "sections": [
+    {
+      "id": "part5",
+      "title": "Part 5 Verb Tenses",
+      "instructions": "เลือกคำที่ถูกต้องที่สุดเติมในช่องว่าง",
+      "groups": [
+        {
+          "id": "part5-mc",
+          "questions": [
+            {
+              "id": "P5-1",
+              "prompt": "Mr. Raj _______ his emails first thing every morning.",
+              "options": [
+                "checks",
+                "check",
+                "is checked",
+                "checking"
+              ],
+              "answer": 0,
+              "explanation": "[ง่าย] (A) ถูก: every morning + ประธานเอกพจน์ → V-s / ตัวลวง: B ไม่เติม -s / C passive แต่มีกรรม / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-2",
+              "prompt": "We _______ a new supplier for paper products last month.",
+              "options": [
+                "choose",
+                "have chosen",
+                "chose",
+                "will choose"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: last month → V2 / ตัวลวง: B ใช้กับ last month ไม่ได้ / A, D ไม่ใช่อดีต"
+            },
+            {
+              "id": "P5-3",
+              "prompt": "The IT team is currently _______ the network in the east building.",
+              "options": [
+                "upgrade",
+                "upgraded",
+                "upgrades",
+                "upgrading"
+              ],
+              "answer": 3,
+              "explanation": "[ง่าย] (D) ถูก: is currently + V-ing / ตัวลวง: A, B, C ใช้หลัง is ในความหมายนี้ไม่ได้"
+            },
+            {
+              "id": "P5-4",
+              "prompt": "The company _______ two new stores in Udon Thani next year.",
+              "options": [
+                "opened",
+                "will open",
+                "has opened",
+                "opening"
+              ],
+              "answer": 1,
+              "explanation": "[ง่าย] (B) ถูก: next year → will / ตัวลวง: A, C อดีต / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-5",
+              "prompt": "Ms. Mei Lin _______ in the accounting department since 2021.",
+              "options": [
+                "has been",
+                "is",
+                "was",
+                "will be"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: since 2021 → has + V3 / ตัวลวง: B, C, D ใช้กับ since ไม่ได้"
+            },
+            {
+              "id": "P5-6",
+              "prompt": "Our team _______ the training program two weeks ago.",
+              "options": [
+                "completes",
+                "has completed",
+                "is completing",
+                "completed"
+              ],
+              "answer": 3,
+              "explanation": "[ง่าย] (D) ถูก: ago → V2 / ตัวลวง: B present perfect ใช้กับ ago ไม่ได้ / A, C ไม่ใช่อดีต"
+            },
+            {
+              "id": "P5-7",
+              "prompt": "The director hasn't _______ the final design yet.",
+              "options": [
+                "approve",
+                "approving",
+                "approved",
+                "approves"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: hasn't + V3 / ตัวลวง: A, D ไม่ใช่ V3 / B V-ing"
+            },
+            {
+              "id": "P5-8",
+              "prompt": "When the new manager _______ next week, we will hold a welcome lunch.",
+              "options": [
+                "will arrive",
+                "arrives",
+                "arrived",
+                "arriving"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: หลัง When ที่พูดถึงอนาคตใช้ Present Simple / ตัวลวง: A ห้าม will / C อดีต / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-9",
+              "prompt": "This printer _______ a new ink cartridge.",
+              "options": [
+                "needs",
+                "is needing",
+                "needing",
+                "have needed"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: need เป็น state verb ไม่ใช้ -ing / ตัวลวง: B ผิดเพราะ -ing / C ไม่มีกริยาแท้ / D have กับประธานเอกพจน์ผิด"
+            },
+            {
+              "id": "P5-10",
+              "prompt": "The train to Bangkok _______ Surin station at 7:15 every morning.",
+              "options": [
+                "leave",
+                "left",
+                "leaves",
+                "is left"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: ตารางเวลา + every morning → V-s / ตัวลวง: A ไม่เติม -s / B อดีต / D passive ผิดความหมาย"
+            },
+            {
+              "id": "P5-11",
+              "prompt": "Kenji _______ as a tour guide for eight years.",
+              "options": [
+                "works",
+                "has worked",
+                "is working",
+                "work"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: for + ช่วงเวลา → has + V3 / ตัวลวง: A, C ไม่บอกความต่อเนื่องจากอดีต / D ไม่เติม -s"
+            },
+            {
+              "id": "P5-12",
+              "prompt": "The hotel _______ its restaurant in 2020.",
+              "options": [
+                "renovates",
+                "has renovated",
+                "will renovate",
+                "renovated"
+              ],
+              "answer": 3,
+              "explanation": "[ง่าย] (D) ถูก: in 2020 (ปีที่ผ่านไปแล้ว) → V2 / ตัวลวง: B ใช้กับปีที่ระบุไม่ได้ / A, C ไม่ใช่อดีต"
+            },
+            {
+              "id": "P5-13",
+              "prompt": "We have bought the tickets, so we _______ visit the trade fair next Saturday.",
+              "options": [
+                "are going to",
+                "went to",
+                "have gone to",
+                "going to"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: ซื้อตั๋วแล้ว = วางแผนไว้ → be going to / ตัวลวง: B, C ไม่ใช่อนาคต / D ขาด are"
+            },
+            {
+              "id": "P5-14",
+              "prompt": "Please wait. Ms. Rosa _______ on another line at the moment.",
+              "options": [
+                "talks",
+                "is talking",
+                "talked",
+                "has talked"
+              ],
+              "answer": 1,
+              "explanation": "[ง่าย] (B) ถูก: at the moment → is + V-ing / ตัวลวง: A ประจำ / C, D ไม่ใช้กับ at the moment"
+            },
+            {
+              "id": "P5-15",
+              "prompt": "Chen Wei has just _______ the quarterly sales figures.",
+              "options": [
+                "send",
+                "sending",
+                "sends",
+                "sent"
+              ],
+              "answer": 3,
+              "explanation": "[ง่าย] (D) ถูก: has just + V3 / ตัวลวง: A, C ไม่ใช่ V3 / B V-ing"
+            },
+            {
+              "id": "P5-16",
+              "prompt": "The delivery van did not _______ on time yesterday.",
+              "options": [
+                "arrive",
+                "arrived",
+                "arriving",
+                "arrives"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: did not + V1 / ตัวลวง: B ห้ามใช้ V2 ซ้ำหลัง did / C, D ผิดรูป"
+            },
+            {
+              "id": "P5-17",
+              "prompt": "The company _______ a sports day for all employees every December.",
+              "options": [
+                "organize",
+                "is organizing",
+                "organizes",
+                "organized"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: every December → V-s / ตัวลวง: A ไม่เติม -s / B ชั่วคราว / D อดีต"
+            },
+            {
+              "id": "P5-18",
+              "prompt": "By the time the conference starts, the staff _______ the meeting room.",
+              "options": [
+                "prepare",
+                "prepared",
+                "will have prepared",
+                "have prepared"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: By the time + อนาคต → will have + V3 / ตัวลวง: A ปัจจุบัน / B อดีต / D ไม่ใช่อนาคต"
+            },
+            {
+              "id": "P5-19",
+              "prompt": "Since Carlos joined the company, sales in the north region _______ by 30 percent.",
+              "options": [
+                "increase",
+                "increased",
+                "are increasing",
+                "have increased"
+              ],
+              "answer": 3,
+              "explanation": "[ยาก] (D) ถูก: Since + อดีต → ประโยคหลัก have + V3 ประธาน sales พหูพจน์ / ตัวลวง: A, C ไม่บอกความต่อเนื่อง / B ไม่เข้ากับ since"
+            },
+            {
+              "id": "P5-20",
+              "prompt": "Please do not open the boxes until the inspector _______ them.",
+              "options": [
+                "checks",
+                "will check",
+                "checked",
+                "checking"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: หลัง until ที่พูดถึงอนาคตใช้ Present Simple / ตัวลวง: B ห้าม will / C อดีต / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-21",
+              "prompt": "The black umbrella near the door _______ to Mr. Pedro Santos.",
+              "options": [
+                "is belonging",
+                "belong",
+                "belongs",
+                "belonging"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: belong เป็น state verb ประธานเอกพจน์ → V-s / ตัวลวง: A ผิดเพราะ -ing / B ไม่เติม -s / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-22",
+              "prompt": "So far, more than 500 people _______ for the free online course.",
+              "options": [
+                "register",
+                "have registered",
+                "registered",
+                "is registering"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: So far → have + V3 / ตัวลวง: C past simple ไม่ใช้กับ so far / A ประจำ / D is ใช้กับ people ไม่ได้"
+            },
+            {
+              "id": "P5-23",
+              "prompt": "Our electricity costs _______ sharply in the last quarter of 2025.",
+              "options": [
+                "rise",
+                "have risen",
+                "rose",
+                "will rise"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: ไตรมาสสุดท้ายของปี 2025 จบแล้ว → V2 / ตัวลวง: B ใช้กับเวลาที่จบแล้วไม่ได้ / A, D ไม่ใช่อดีต"
+            },
+            {
+              "id": "P5-24",
+              "prompt": "The workers _______ the old sign above the main entrance right now.",
+              "options": [
+                "replace",
+                "are replacing",
+                "replaced",
+                "have replaced"
+              ],
+              "answer": 1,
+              "explanation": "[ง่าย] (B) ถูก: right now → are + V-ing / ตัวลวง: A ประจำ / C, D ไม่ใช้กับ right now"
+            },
+            {
+              "id": "P5-25",
+              "prompt": "I'm sorry the report is late. I _______ it to you by 5 p.m. today.",
+              "options": [
+                "send",
+                "sent",
+                "have sent",
+                "will send"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: สัญญาว่าจะทำ → will / ตัวลวง: A ไม่ใช้สัญญาเรื่องอนาคต / B, C ไม่ใช่อนาคต"
+            },
+            {
+              "id": "P5-26",
+              "prompt": "The city has recently _______ a new bus route to the university.",
+              "options": [
+                "introduce",
+                "introduced",
+                "introducing",
+                "introduces"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: has recently + V3 / ตัวลวง: A, D ไม่ใช่ V3 / C V-ing"
+            },
+            {
+              "id": "P5-27",
+              "prompt": "Do you _______ who is responsible for the new project?",
+              "options": [
+                "know",
+                "knowing",
+                "knew",
+                "known"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: Do + ประธาน + V1 / ตัวลวง: B V-ing / C V2 / D V3 ใช้หลัง do ไม่ได้"
+            },
+            {
+              "id": "P5-28",
+              "prompt": "The marketing team will launch the campaign as soon as the budget _______ approved.",
+              "options": [
+                "will be",
+                "is",
+                "was",
+                "being"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: หลัง as soon as ที่พูดถึงอนาคตใช้ Present Simple (is approved) / ตัวลวง: A ห้าม will / C อดีต / D ไม่มีกริยาแท้"
+            },
+            {
+              "id": "P5-29",
+              "prompt": "When _______ the new copier?",
+              "options": [
+                "have you ordered",
+                "you ordered",
+                "did you order",
+                "you have ordered"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: คำถาม When ถามเวลาในอดีต → did + ประธาน + V1 / ตัวลวง: A present perfect ใช้กับ When ไม่ได้ / B, D ไม่มีการสลับเป็นรูปคำถาม"
+            },
+            {
+              "id": "P5-30",
+              "prompt": "This is the best product presentation I have ever _______.",
+              "options": [
+                "see",
+                "saw",
+                "seeing",
+                "seen"
+              ],
+              "answer": 3,
+              "explanation": "[ยาก] (D) ถูก: have ever + V3 / ตัวลวง: A V1 / B V2 / C V-ing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,10 @@
   "tests": [
     "week-02",
     "week-02-part1",
-    "week-02-part5"
+    "week-02-part5",
+    "week-03",
+    "week-03-part2",
+    "week-03-part5",
+    "week-03-vocab"
   ]
 }

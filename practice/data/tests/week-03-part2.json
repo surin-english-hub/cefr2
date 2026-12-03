@@ -1,0 +1,459 @@
+{
+  "id": "week-03-part2",
+  "title": "Week 3 · Part 2 Wh- Questions",
+  "description": "ฟังคำถาม Wh- แล้วเลือกคำตอบที่เหมาะสมที่สุดจาก (A)–(C) (12 ข้อ · CLO 2, 4)",
+  "level": "A2–B1",
+  "timeLimitMinutes": 6,
+  "voices": {
+    "US-W": "en-US-JennyNeural",
+    "US-M": "en-US-GuyNeural",
+    "UK-W": "en-GB-SoniaNeural",
+    "UK-M": "en-GB-RyanNeural",
+    "AU-W": "en-AU-NatashaNeural",
+    "AU-M": "en-AU-WilliamNeural",
+    "CA-W": "en-CA-ClaraNeural",
+    "CA-M": "en-CA-LiamNeural",
+    "N": "en-US-JennyNeural"
+  },
+  "sections": [
+    {
+      "id": "part2",
+      "title": "Part 2 Question–Response",
+      "instructions": "ฟังคำถาม 1 ประโยค และคำตอบ (A) (B) (C) แล้วเลือกคำตอบที่เหมาะสมที่สุด (โจทย์และตัวเลือกไม่พิมพ์ไว้ เหมือนข้อสอบจริง)",
+      "groups": [
+        {
+          "id": "p2-01",
+          "label": "Question 1",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "CA-W",
+              "text": "Who wrote this sales report?"
+            },
+            {
+              "speaker": "US-M",
+              "text": "A. Yes, it's a good report."
+            },
+            {
+              "speaker": "US-M",
+              "text": "B. By next Friday."
+            },
+            {
+              "speaker": "US-M",
+              "text": "C. Priya in the marketing team."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-1",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: Who → ตอบชื่อคน / ตัวลวง: A Yes และ report ซ้ำ / B ตอบเวลา"
+            }
+          ]
+        },
+        {
+          "id": "p2-02",
+          "label": "Question 2",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "UK-M",
+              "text": "Where is the nearest post office?"
+            },
+            {
+              "speaker": "AU-W",
+              "text": "A. Just around the corner."
+            },
+            {
+              "speaker": "AU-W",
+              "text": "B. I posted it online."
+            },
+            {
+              "speaker": "AU-W",
+              "text": "C. At nine thirty."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-2",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 0,
+              "explanation": "[ง่าย] (A) ถูก: Where → ตอบสถานที่ / ตัวลวง: B posted รูปคล้าย post / C ตอบเวลา"
+            }
+          ]
+        },
+        {
+          "id": "p2-03",
+          "label": "Question 3",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "US-W",
+              "text": "When did you finish the inventory check?"
+            },
+            {
+              "speaker": "UK-M",
+              "text": "A. In the storage room."
+            },
+            {
+              "speaker": "UK-M",
+              "text": "B. Late last night."
+            },
+            {
+              "speaker": "UK-M",
+              "text": "C. No, it's not finished."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-3",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 1,
+              "explanation": "[ง่าย] (B) ถูก: When → ตอบเวลา / ตัวลวง: A ตอบสถานที่ / C No และ finish ซ้ำ"
+            }
+          ]
+        },
+        {
+          "id": "p2-04",
+          "label": "Question 4",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "AU-M",
+              "text": "Why is the parking lot so crowded today?"
+            },
+            {
+              "speaker": "CA-W",
+              "text": "A. About two hundred cars."
+            },
+            {
+              "speaker": "CA-W",
+              "text": "B. There's a job fair in the main hall."
+            },
+            {
+              "speaker": "CA-W",
+              "text": "C. No, I didn't park there."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-4",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: Why → บอกเหตุผลโดยไม่ใช้ Because / ตัวลวง: A ตอบจำนวน / C No และ park ซ้ำ"
+            }
+          ]
+        },
+        {
+          "id": "p2-05",
+          "label": "Question 5",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "UK-W",
+              "text": "How much does the express delivery cost?"
+            },
+            {
+              "speaker": "US-M",
+              "text": "A. Yes, it's very fast."
+            },
+            {
+              "speaker": "US-M",
+              "text": "B. About two days."
+            },
+            {
+              "speaker": "US-M",
+              "text": "C. Two hundred baht."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-5",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 2,
+              "explanation": "[ง่าย] (C) ถูก: How much → ตอบราคา / ตัวลวง: A Yes / B ตอบระยะเวลา (How long)"
+            }
+          ]
+        },
+        {
+          "id": "p2-06",
+          "label": "Question 6",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "CA-M",
+              "text": "What time does the workshop start?"
+            },
+            {
+              "speaker": "UK-W",
+              "text": "A. Right after lunch."
+            },
+            {
+              "speaker": "UK-W",
+              "text": "B. In the workshop downstairs."
+            },
+            {
+              "speaker": "UK-W",
+              "text": "C. Yes, I'd like to join."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-6",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: What time → ตอบเวลา / ตัวลวง: B workshop ซ้ำและตอบสถานที่ / C Yes"
+            }
+          ]
+        },
+        {
+          "id": "p2-07",
+          "label": "Question 7",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "US-M",
+              "text": "Who should I talk to about a refund?"
+            },
+            {
+              "speaker": "AU-W",
+              "text": "A. The customer service counter."
+            },
+            {
+              "speaker": "AU-W",
+              "text": "B. I'll talk to you later."
+            },
+            {
+              "speaker": "AU-W",
+              "text": "C. Yes, it's refundable."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-7",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 0,
+              "explanation": "[ง่าย] (A) ถูก: Who → ตอบเป็นหน่วยงานได้ / ตัวลวง: B talk ซ้ำ / C Yes และ refundable รูปคล้าย refund"
+            }
+          ]
+        },
+        {
+          "id": "p2-08",
+          "label": "Question 8",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "AU-W",
+              "text": "Which color do you prefer for the new logo?"
+            },
+            {
+              "speaker": "CA-M",
+              "text": "A. Yes, I like it."
+            },
+            {
+              "speaker": "CA-M",
+              "text": "B. We'll log in later."
+            },
+            {
+              "speaker": "CA-M",
+              "text": "C. The blue one looks more professional."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-8",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: Which → the … one / ตัวลวง: A Yes / B log in เสียงคล้าย logo"
+            }
+          ]
+        },
+        {
+          "id": "p2-09",
+          "label": "Question 9",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "UK-M",
+              "text": "How often is the equipment inspected?"
+            },
+            {
+              "speaker": "US-W",
+              "text": "A. For about an hour."
+            },
+            {
+              "speaker": "US-W",
+              "text": "B. Twice a year."
+            },
+            {
+              "speaker": "US-W",
+              "text": "C. The inspector is here."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-9",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: How often → ตอบความถี่ / ตัวลวง: A ตอบ How long / C inspector รูปคล้าย inspected"
+            }
+          ]
+        },
+        {
+          "id": "p2-10",
+          "label": "Question 10",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "CA-W",
+              "text": "Where did you put the extra chairs for the seminar?"
+            },
+            {
+              "speaker": "AU-M",
+              "text": "A. Yes, we need more."
+            },
+            {
+              "speaker": "AU-M",
+              "text": "B. After the seminar."
+            },
+            {
+              "speaker": "AU-M",
+              "text": "C. They're stacked near the stage."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-10",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: Where → ตอบตำแหน่ง / ตัวลวง: A Yes / B seminar ซ้ำและตอบเวลา"
+            }
+          ]
+        },
+        {
+          "id": "p2-11",
+          "label": "Question 11",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "US-W",
+              "text": "When will the price list be updated?"
+            },
+            {
+              "speaker": "CA-M",
+              "text": "A. The manager hasn't approved it yet."
+            },
+            {
+              "speaker": "CA-M",
+              "text": "B. On the company website."
+            },
+            {
+              "speaker": "CA-M",
+              "text": "C. It's a long list."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-11",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: คำตอบอ้อม: ยังบอกเวลาไม่ได้เพราะรออนุมัติ / ตัวลวง: B ตอบสถานที่ หลอกได้เพราะเกี่ยวกับรายการราคา / C list ซ้ำ"
+            }
+          ]
+        },
+        {
+          "id": "p2-12",
+          "label": "Question 12",
+          "playLimit": 1,
+          "script": [
+            {
+              "speaker": "AU-M",
+              "text": "Why hasn't the projector been fixed?"
+            },
+            {
+              "speaker": "UK-W",
+              "text": "A. The project is almost finished."
+            },
+            {
+              "speaker": "UK-W",
+              "text": "B. The new part arrives tomorrow."
+            },
+            {
+              "speaker": "UK-W",
+              "text": "C. It's fixed to the ceiling."
+            }
+          ],
+          "questions": [
+            {
+              "id": "P2-12",
+              "prompt": "Mark your answer.",
+              "options": [
+                "A",
+                "B",
+                "C"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: บอกเหตุผลโดยอ้อม: ยังรออะไหล่ / ตัวลวง: A project เสียงคล้าย projector / C fixed ซ้ำแต่ความหมายเป็น \"ยึดติด\""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

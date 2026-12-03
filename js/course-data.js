@@ -122,12 +122,17 @@ window.COURSE = {
       L: "Part 2 Question–Response: Wh- questions",
       R: "Part 5: Verb Tenses",
       book: "บทที่ 2", clo: [2, 3, 4], assess: "Quiz 1",
+      links: {
+        handout: "docs/week-03/Week03_Handout_Part2_WhQuestions_Part5_VerbTenses.docx",
+        practice: "practice/#/practice/week-03"
+      },
       handout: [
-        "A: ฟังคำแรกของคำถาม (Who / When / Where / Why / How)",
-        "A: กับดัก: ตอบ Yes/No กับคำถาม Wh-, คำซ้ำ, เสียงคล้าย",
-        "B: Present Simple vs Present Continuous",
-        "B: Past Simple vs Present Perfect",
-        "B: will vs be going to และ signal words"
+        "A: ฟังคำแรกของคำถาม (Who / When / Where / Why / How) และกับดัก 5 แบบ",
+        "A: เทคนิค 3 ขั้น + คำตอบอ้อม + แบบฝึก Part 2 10 ข้อ",
+        "B: Present Simple / Continuous, Past Simple / Present Perfect, will / be going to",
+        "B: signal words และกฎ time clause (หลัง when ห้าม will) + แบบฝึก Part 5 15 ข้อ",
+        "C: คำศัพท์ 20 คำ พร้อมตระกูลคำและ collocation + แบบฝึกคำศัพท์ 8 ข้อ",
+        "เฉลยพร้อมคำอธิบาย · ฝึกต่อบนเว็บ 52 ข้อ (Part 2 12 + Part 5 30 + คำศัพท์ 10)"
       ]
     },
     {
