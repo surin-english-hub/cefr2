@@ -53,6 +53,7 @@
     ["listening.html", "Listening", "listening"],
     ["reading.html", "Reading & Grammar", "reading"],
     ["writing.html", "Writing", "writing"],
+    ["vocab.html", "คำศัพท์", "vocab"],
     ["quizzes.html", "Quizzes", "quizzes"],
     ["mock-tests.html", "Mock Tests", "mock"],
     ["downloads.html", "ดาวน์โหลด", "downloads"]
@@ -273,7 +274,7 @@
       "</section>" +
       (placementWeek(w.n) ? placementCard() : "") +
       '<section class="block"><h2>สื่อประจำสัปดาห์</h2><div class="mats">' +
-        mat("handout", "📄", "Handout") + mat("slides", "🖥️", "สไลด์") + mat("worksheet", "📝", "ใบงาน") + mat("practice", "🎧", "ฝึกบนเว็บ") +
+        mat("handout", "📄", "Handout") + mat("slides", "🖥️", "สไลด์") + mat("worksheet", "📝", "ใบงาน") + mat("practice", "🎧", "ฝึกบนเว็บ") + mat("vocab", "🗂️", "การ์ดคำศัพท์") +
       "</div></section>" +
       '<section class="block"><h2>หัวข้อที่เรียน</h2><ol class="outline">' + outline + "</ol></section>") +
       '<div class="pager">' + navLink(prev, "←") + navLink(next, "") + "</div>";

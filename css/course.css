@@ -184,7 +184,7 @@ details ol { margin: 8px 0 0; padding-left: 1.4em; }
 /* ---------- week page ---------- */
 .crumb { font-size: .9rem; color: var(--muted); margin: 0 0 8px; }
 .crumb a { text-decoration: none; }
-.mats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.mats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
 .mat { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: var(--radius); border: 1px dashed var(--line); color: var(--muted); }
 .mat span { font-size: 1.4rem; }
 .mat small { font-size: .8rem; }
@@ -213,3 +213,44 @@ details ol { margin: 8px 0 0; padding-left: 1.4em; }
 .btn.primary:hover { opacity: .92; }
 .pt-steps { margin: 12px 0 8px; padding-left: 1.4em; }
 .pt-steps li { padding: 2px 0; }
+
+/* ---------- การ์ดคำศัพท์ (vocab.html) ---------- */
+.vc-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 18px; }
+.vc-tools label { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; max-width: 100%; }
+.vc-tools select { max-width: 100%; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); margin-left: 6px; }
+.vc-seg { display: inline-flex; }
+.vc-seg .btn { border-radius: 0; }
+.vc-seg .btn:first-child { border-radius: 10px 0 0 10px; }
+.vc-seg .btn:last-child { border-radius: 0 10px 10px 0; margin-left: -1px; }
+.btn.on { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.vc-progress { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .92rem; margin-left: auto; }
+.vc-progress .bar { width: 120px; }
+.vc-stage { max-width: 620px; margin: 0 auto 22px; }
+.vc-card { position: relative; display: block; width: 100%; height: 300px; padding: 0; border: 0; background: none; cursor: pointer; perspective: 1200px; font: inherit; color: inherit; }
+.vc-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 26px 28px;
+  border-radius: 18px; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  transition: transform .5s ease; text-align: center; }
+.vc-back { transform: rotateY(180deg); align-items: stretch; text-align: left; justify-content: center; background: var(--surface-2); }
+.vc-card.flipped .vc-front { transform: rotateY(-180deg); }
+.vc-card.flipped .vc-back { transform: rotateY(0); }
+.vc-meta { font-size: .82rem; color: var(--muted); }
+.vc-word { font-size: clamp(2rem, 6vw, 2.9rem); font-weight: 700; color: var(--brand); line-height: 1.2; }
+.vc-pos { font-size: 1.05rem; color: var(--accent); font-weight: 600; }
+.vc-hint { font-size: .82rem; color: var(--muted); margin-top: 8px; }
+.vc-th { font-size: 1.7rem; font-weight: 700; text-align: center; margin-bottom: 6px; }
+.vc-row { display: grid; grid-template-columns: 86px 1fr; gap: 10px; font-size: 1rem; line-height: 1.5; }
+.vc-row b { color: var(--muted); font-weight: 600; font-size: .9rem; }
+.vc-ex span { font-style: italic; }
+.vc-audio, .vc-mark, .vc-nav { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.vc-mark .btn { min-width: 150px; justify-content: center; font-weight: 600; }
+.vc-yes { border-color: var(--ok); color: var(--ok); }
+.vc-yes:hover { background: var(--ok-bg); border-color: var(--ok); }
+.vc-no { border-color: var(--accent); color: var(--accent); }
+.vc-nav { align-items: center; }
+.vc-count { min-width: 70px; text-align: center; color: var(--muted); }
+.vc-empty { max-width: 620px; margin: 0 auto 22px; text-align: center; padding: 40px 20px; }
+.vc-list summary { cursor: pointer; font-weight: 600; }
+.vc-list table { margin-top: 12px; }
+.vc-known td { color: var(--muted); }
+.vc-known td:first-child b::after { content: " ✓"; color: var(--ok); }
+@media (max-width: 600px) { .vc-tools label, .vc-tools select { width: 100%; margin-left: 0; } .vc-card { height: 340px; } .vc-progress { margin-left: 0; } .vc-row { grid-template-columns: 1fr; gap: 0; } }

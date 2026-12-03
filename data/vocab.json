@@ -1,0 +1,393 @@
+{
+ "note": "คำศัพท์ประจำสัปดาห์ (ไม่นับคะแนน) · Designed by Suparat Walakanon, The International Studies Center, RMUTI, Surin Campus",
+ "voices": {
+  "US": "en-US-JennyNeural",
+  "UK": "en-GB-RyanNeural"
+ },
+ "weeks": [
+  {
+   "n": 2,
+   "title": "Part 1 Photographs + Word Form",
+   "groups": [
+    {
+     "name": "Part 1: ภาพและการกระทำ",
+     "words": [
+      {
+       "id": "w02-01",
+       "word": "stack",
+       "pos": "v.",
+       "th": "วางซ้อนกัน",
+       "family": "stack (n.)",
+       "colloc": "stack boxes / chairs",
+       "example": "Please stack the chairs after the meeting."
+      },
+      {
+       "id": "w02-02",
+       "word": "arrange",
+       "pos": "v.",
+       "th": "จัดเรียง",
+       "family": "arrangement (n.)",
+       "colloc": "arrange flowers, arrange a meeting",
+       "example": "Ms. Nipa arranged the books on the shelf."
+      },
+      {
+       "id": "w02-03",
+       "word": "pour",
+       "pos": "v.",
+       "th": "ริน, เท",
+       "family": "—",
+       "colloc": "pour coffee / water",
+       "example": "He poured some water into a glass."
+      },
+      {
+       "id": "w02-04",
+       "word": "reach for",
+       "pos": "v.",
+       "th": "เอื้อมมือหยิบ",
+       "family": "reach (v.)",
+       "colloc": "reach for a file / a book",
+       "example": "She reached for a folder on the top shelf."
+      },
+      {
+       "id": "w02-05",
+       "word": "shelf",
+       "pos": "n.",
+       "th": "ชั้นวาง",
+       "family": "shelves (pl.)",
+       "colloc": "on the shelf, the top shelf",
+       "example": "The printer paper is on the bottom shelf."
+      },
+      {
+       "id": "w02-06",
+       "word": "folder",
+       "pos": "n.",
+       "th": "แฟ้ม",
+       "family": "fold (v.)",
+       "colloc": "a file folder, put … in a folder",
+       "example": "Put the contracts in the blue folder."
+      },
+      {
+       "id": "w02-07",
+       "word": "sweep",
+       "pos": "v.",
+       "th": "กวาด",
+       "family": "sweeper (n.)",
+       "colloc": "sweep the floor / the sidewalk",
+       "example": "A worker is sweeping the floor."
+      },
+      {
+       "id": "w02-08",
+       "word": "sidewalk",
+       "pos": "n.",
+       "th": "ทางเท้า",
+       "family": "—",
+       "colloc": "on the sidewalk",
+       "example": "Please do not park on the sidewalk."
+      },
+      {
+       "id": "w02-09",
+       "word": "vehicle",
+       "pos": "n.",
+       "th": "ยานพาหนะ",
+       "family": "—",
+       "colloc": "park a vehicle, a delivery vehicle",
+       "example": "All vehicles must stop at the gate."
+      }
+     ]
+    },
+    {
+     "name": "Part 5: Word Form",
+     "words": [
+      {
+       "id": "w02-10",
+       "word": "expansion",
+       "pos": "n.",
+       "th": "การขยาย",
+       "family": "expand (v.)",
+       "colloc": "business expansion, an expansion plan",
+       "example": "The company announced an expansion plan."
+      },
+      {
+       "id": "w02-11",
+       "word": "applicant",
+       "pos": "n.",
+       "th": "ผู้สมัคร",
+       "family": "apply (v.), application (n.)",
+       "colloc": "a job applicant",
+       "example": "Each applicant must send a resume."
+      },
+      {
+       "id": "w02-12",
+       "word": "decision",
+       "pos": "n.",
+       "th": "การตัดสินใจ",
+       "family": "decide (v.)",
+       "colloc": "make a decision",
+       "example": "We will make a decision by Friday."
+      },
+      {
+       "id": "w02-13",
+       "word": "impressive",
+       "pos": "adj.",
+       "th": "น่าประทับใจ",
+       "family": "impress (v.), impression (n.)",
+       "colloc": "an impressive result",
+       "example": "Her presentation was very impressive."
+      },
+      {
+       "id": "w02-14",
+       "word": "remarkably",
+       "pos": "adv.",
+       "th": "อย่างโดดเด่น",
+       "family": "remarkable (adj.)",
+       "colloc": "remarkably well / fast",
+       "example": "The new branch did remarkably well."
+      },
+      {
+       "id": "w02-15",
+       "word": "encourage",
+       "pos": "v.",
+       "th": "สนับสนุน, กระตุ้น",
+       "family": "encouragement (n.)",
+       "colloc": "encourage someone to + V1",
+       "example": "The manager encourages us to share ideas."
+      },
+      {
+       "id": "w02-16",
+       "word": "steadily",
+       "pos": "adv.",
+       "th": "อย่างสม่ำเสมอ",
+       "family": "steady (adj.)",
+       "colloc": "grow / rise steadily",
+       "example": "Our sales grew steadily last year."
+      },
+      {
+       "id": "w02-17",
+       "word": "costly",
+       "pos": "adj.",
+       "th": "แพง, สิ้นเปลือง",
+       "family": "cost (n./v.)",
+       "colloc": "a costly mistake",
+       "example": "The repair was more costly than expected."
+      },
+      {
+       "id": "w02-18",
+       "word": "renovation",
+       "pos": "n.",
+       "th": "การปรับปรุงซ่อมแซม",
+       "family": "renovate (v.)",
+       "colloc": "under renovation",
+       "example": "The lobby is under renovation this month."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Part 2 Wh- Questions + Verb Tenses",
+   "groups": [
+    {
+     "name": "งานและการประชุม",
+     "words": [
+      {
+       "id": "w03-01",
+       "word": "in charge of",
+       "pos": "phr.",
+       "th": "รับผิดชอบ ดูแล",
+       "family": "charge (n.)",
+       "colloc": "be in charge of a team / a project",
+       "example": "Ms. Rosa is in charge of the new project."
+      },
+      {
+       "id": "w03-02",
+       "word": "session",
+       "pos": "n.",
+       "th": "ช่วงการประชุม/อบรม",
+       "family": "—",
+       "colloc": "training session, question-and-answer session",
+       "example": "The morning session starts at nine."
+      },
+      {
+       "id": "w03-03",
+       "word": "proposal",
+       "pos": "n.",
+       "th": "ข้อเสนอ",
+       "family": "propose (v.)",
+       "colloc": "submit / accept / reject a proposal",
+       "example": "The board accepted our proposal."
+      },
+      {
+       "id": "w03-04",
+       "word": "client",
+       "pos": "n.",
+       "th": "ลูกค้า (งานบริการ)",
+       "family": "—",
+       "colloc": "meet a client, a new client",
+       "example": "We have a lunch meeting with a client."
+      },
+      {
+       "id": "w03-05",
+       "word": "invoice",
+       "pos": "n.",
+       "th": "ใบแจ้งหนี้",
+       "family": "invoice (v.)",
+       "colloc": "send / pay an invoice",
+       "example": "Please pay the invoice within 30 days."
+      }
+     ]
+    },
+    {
+     "name": "เดินทางและสถานที่",
+     "words": [
+      {
+       "id": "w03-06",
+       "word": "visitor's pass",
+       "pos": "n.",
+       "th": "บัตรผู้มาติดต่อ",
+       "family": "visit (v.), visitor (n.)",
+       "colloc": "get / show / wear a visitor's pass",
+       "example": "Wear your visitor's pass at all times."
+      },
+      {
+       "id": "w03-07",
+       "word": "security desk",
+       "pos": "n.",
+       "th": "จุดรักษาความปลอดภัย",
+       "family": "secure (adj.), security (n.)",
+       "colloc": "at the security desk",
+       "example": "Leave the key at the security desk."
+      },
+      {
+       "id": "w03-08",
+       "word": "arrivals gate",
+       "pos": "n.",
+       "th": "ทางออกผู้โดยสารขาเข้า",
+       "family": "arrive (v.), arrival (n.)",
+       "colloc": "wait at the arrivals gate",
+       "example": "I'll meet you at the arrivals gate."
+      },
+      {
+       "id": "w03-09",
+       "word": "shuttle bus",
+       "pos": "n.",
+       "th": "รถรับส่ง",
+       "family": "—",
+       "colloc": "take / catch the shuttle bus",
+       "example": "Guests can take the free shuttle bus."
+      },
+      {
+       "id": "w03-10",
+       "word": "conference",
+       "pos": "n.",
+       "th": "การประชุมใหญ่",
+       "family": "confer (v.)",
+       "colloc": "attend / hold a conference",
+       "example": "Over 300 people attended the conference."
+      }
+     ]
+    },
+    {
+     "name": "ธุรกิจและการขนส่ง",
+     "words": [
+      {
+       "id": "w03-11",
+       "word": "shipment",
+       "pos": "n.",
+       "th": "สินค้าที่ส่ง การจัดส่ง",
+       "family": "ship (v.)",
+       "colloc": "receive / delay a shipment",
+       "example": "The shipment was delayed by the storm."
+      },
+      {
+       "id": "w03-12",
+       "word": "warehouse",
+       "pos": "n.",
+       "th": "โกดังสินค้า",
+       "family": "—",
+       "colloc": "in the warehouse, warehouse staff",
+       "example": "The boxes are stored in the warehouse."
+      },
+      {
+       "id": "w03-13",
+       "word": "branch",
+       "pos": "n.",
+       "th": "สาขา",
+       "family": "—",
+       "colloc": "open / close a branch, branch manager",
+       "example": "The bank opened a new branch downtown."
+      },
+      {
+       "id": "w03-14",
+       "word": "budget",
+       "pos": "n.",
+       "th": "งบประมาณ",
+       "family": "budget (v.)",
+       "colloc": "a budget for…, within budget, over budget",
+       "example": "The project finished within budget."
+      },
+      {
+       "id": "w03-15",
+       "word": "overseas",
+       "pos": "adj./adv.",
+       "th": "ต่างประเทศ",
+       "family": "—",
+       "colloc": "overseas customers, travel overseas",
+       "example": "Our overseas sales are growing."
+      }
+     ]
+    },
+    {
+     "name": "ตัวเลขและการเปลี่ยนแปลง",
+     "words": [
+      {
+       "id": "w03-16",
+       "word": "increase",
+       "pos": "v./n.",
+       "th": "เพิ่มขึ้น การเพิ่มขึ้น",
+       "family": "increasing (adj.), increasingly (adv.)",
+       "colloc": "increase by 10 percent, an increase in sales",
+       "example": "There was an increase in online orders."
+      },
+      {
+       "id": "w03-17",
+       "word": "quarter",
+       "pos": "n.",
+       "th": "ไตรมาส (3 เดือน)",
+       "family": "quarterly (adj./adv.)",
+       "colloc": "first quarter, last quarter",
+       "example": "Profits rose in the first quarter."
+      },
+      {
+       "id": "w03-18",
+       "word": "steadily",
+       "pos": "adv.",
+       "th": "อย่างสม่ำเสมอ",
+       "family": "steady (adj.)",
+       "colloc": "grow / rise steadily",
+       "example": "Prices have risen steadily this year."
+      },
+      {
+       "id": "w03-19",
+       "word": "install",
+       "pos": "v.",
+       "th": "ติดตั้ง",
+       "family": "installation (n.)",
+       "colloc": "install software / equipment",
+       "example": "The technician installed a new printer."
+      },
+      {
+       "id": "w03-20",
+       "word": "complete",
+       "pos": "v./adj.",
+       "th": "ทำให้เสร็จ ครบถ้วน",
+       "family": "completion (n.), completely (adv.)",
+       "colloc": "complete a project / a form",
+       "example": "Please complete this form in English."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

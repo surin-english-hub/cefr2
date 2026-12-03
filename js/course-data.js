@@ -103,6 +103,7 @@ window.COURSE = {
       book: "บทที่ 1", clo: [2, 3, 4], assess: "",
       links: {
         handout: "docs/week-02/Week02_Handout_Part1_Photographs_Part5_WordForm.docx",
+        vocab: "vocab.html?w=2",
         slides: "docs/week-02/Week02_Part1_Photographs_Part5_WordForm.pptx",
         worksheet: "docs/week-02/Week02_Worksheet_Part1_Photographs_Part5_WordForm.docx",
         practice: "practice/#/practice/week-02"
@@ -124,7 +125,8 @@ window.COURSE = {
       book: "บทที่ 2", clo: [2, 3, 4], assess: "Quiz 1",
       links: {
         handout: "docs/week-03/Week03_Handout_Part2_WhQuestions_Part5_VerbTenses.docx",
-        practice: "practice/#/practice/week-03"
+        practice: "practice/#/practice/week-03",
+        vocab: "vocab.html?w=3"
       },
       handout: [
         "A: ฟังคำแรกของคำถาม (Who / When / Where / Why / How) และกับดัก 5 แบบ",
