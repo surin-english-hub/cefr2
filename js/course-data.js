@@ -300,6 +300,7 @@ window.COURSE = {
       groups: [
         { name: "Part 5 Incomplete Sentences", week: 2, practice: [
           { title: "Week 2 · Part 5 Word Form (30 ข้อ)", href: "practice/#/practice/week-02-part5" },
+          { title: "Week 2 · Part 5 Word Form ชุดเสริม ระดับยาก (30 ข้อ) + coaching points", href: "practice/#/practice/week-02-part5-hard" },
           { title: "Week 3 · Part 5 Verb Tenses (30 ข้อ)", href: "practice/#/practice/week-03-part5" },
           { title: "Week 3 · คำศัพท์แบบ Part 5 (10 ข้อ)", href: "practice/#/practice/week-03-vocab" }
         ] },

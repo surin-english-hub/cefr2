@@ -1,0 +1,381 @@
+{
+  "id": "week-02-part5-hard",
+  "title": "Week 2 · Part 5 Word Form ชุดเสริม (ระดับยาก)",
+  "description": "Word Form ที่ยากขึ้น: คน/สิ่ง, -ing/-ed, adverb ตำแหน่งพิเศษ, คำคู่หน้าตาคล้าย (30 ข้อ · ปานกลาง 12 / ยาก 18 · CLO 2, 3)",
+  "level": "B1",
+  "timeLimitMinutes": 18,
+  "sections": [
+    {
+      "id": "part5",
+      "title": "Part 5 Word Form (ชุดเสริม)",
+      "instructions": "Coaching points ชุดนี้ (ยากกว่าชุดแรก)\nลำดับคิด 3 ขั้น: (1) ดูตัวเลือก รากเดียวกัน = ข้อ Word Form (2) ดูซ้าย–ขวาของช่อง บอกชนิดคำ แล้วตัดตัวเลือกผิดชนิด (3) ถ้าเหลือชนิดเดียวกัน 2 ตัว ให้ตัดสินด้วยความหมาย\nT2 คน หรือ สิ่ง? · T3 -ing ทำให้รู้สึก / -ed รู้สึก · T4 adverb ขยาย V3, adj. หรือทั้งประโยคได้ · T5 linking verb + adj. · T6 คำคู่หน้าตาคล้าย (economic/economical) · T7 คำนามประสมและสำนวนคงที่ · T8 -en/-ize หลัง to, V-ing หลัง preposition\nเฉลยทุกข้อบอกรหัสเทคนิค ข้อที่ผิดให้จดรหัสไว้ แล้วทบทวนเทคนิคที่พลาดบ่อยที่สุด",
+      "groups": [
+        {
+          "id": "part5-mc",
+          "questions": [
+            {
+              "id": "P5H-1",
+              "prompt": "All _______ in the workshop will receive a certificate.",
+              "options": [
+                "participants",
+                "participate",
+                "participation",
+                "participatory"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: All + คำนามพหูพจน์ที่เป็นคน เพราะคนได้รับใบประกาศ / B verb / C การเข้าร่วม (ไม่ใช่คน) / D adj.\n💡 เทคนิค T2: คน หรือ สิ่ง?"
+            },
+            {
+              "id": "P5H-2",
+              "prompt": "Our _______ to customer service has won us many loyal clients.",
+              "options": [
+                "commit",
+                "committed",
+                "committing",
+                "commitment"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: หลัง Our ต้องเป็น noun / A verb / B V3, adj. / C V-ing หลัง Our ในความหมายนี้ไม่ได้\n💡 เทคนิค T7: คำนามประสมและสำนวนคงที่"
+            },
+            {
+              "id": "P5H-3",
+              "prompt": "Many customers found the new return policy _______, so the store simplified it.",
+              "options": [
+                "confused",
+                "confusing",
+                "confuse",
+                "confusion"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: find + กรรม + adj. นโยบายทำให้คนสับสน → -ing / A -ed ใช้กับคนที่รู้สึกสับสน / C verb / D noun\n💡 เทคนิค T3: -ing ทำให้รู้สึก / -ed รู้สึกหรือถูกกระทำ"
+            },
+            {
+              "id": "P5H-4",
+              "prompt": "The staff were _______ by the sudden change in the work schedule.",
+              "options": [
+                "surprise",
+                "surprising",
+                "surprisingly",
+                "surprised"
+              ],
+              "answer": 3,
+              "explanation": "[ยาก] (D) ถูก: คนรู้สึกประหลาดใจ + by → -ed / B -ing ใช้กับสิ่งที่ทำให้ประหลาดใจ / A noun, verb / C adverb\n💡 เทคนิค T3: -ing ทำให้รู้สึก / -ed รู้สึกหรือถูกกระทำ"
+            },
+            {
+              "id": "P5H-5",
+              "prompt": "The conference hall has been _______ renovated and can now seat 500 people.",
+              "options": [
+                "new",
+                "newer",
+                "newly",
+                "newness"
+              ],
+              "answer": 2,
+              "explanation": "[ปานกลาง] (C) ถูก: adverb ขยาย V3 renovated / A, B adj. / D noun\n💡 เทคนิค T4: adverb ขยายได้มากกว่า verb"
+            },
+            {
+              "id": "P5H-6",
+              "prompt": "The new phone is _______ cheaper than the previous model.",
+              "options": [
+                "considerably",
+                "considerable",
+                "consider",
+                "consideration"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: adverb ขยาย adj. ขั้นกว่า cheaper / B adj. ขยาย adj. ไม่ได้ / C verb / D noun\n💡 เทคนิค T4: adverb ขยายได้มากกว่า verb"
+            },
+            {
+              "id": "P5H-7",
+              "prompt": "Taking the train is more _______ than driving because it uses less fuel and costs less.",
+              "options": [
+                "economic",
+                "economical",
+                "economy",
+                "economically"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: economical = ประหยัด / A economic = เกี่ยวกับเศรษฐกิจ (adj. เหมือนกันแต่ผิดความหมาย) / C noun / D adverb\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-8",
+              "prompt": "Despite the bad weather, sales remained _______ throughout the month.",
+              "options": [
+                "stable",
+                "stably",
+                "stability",
+                "stabilize"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: remain เป็น linking verb ตามด้วย adj. / B adverb หลอกเพราะอยู่หลังกริยา / C noun / D verb\n💡 เทคนิค T5: linking verb + adjective"
+            },
+            {
+              "id": "P5H-9",
+              "prompt": "All workers must follow the safety _______ at the factory.",
+              "options": [
+                "regulate",
+                "regulatory",
+                "regulated",
+                "regulations"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: safety regulations = กฎความปลอดภัย (คำนามประสม) / A verb / B, C adj. ไม่มีคำนามตามหลัง\n💡 เทคนิค T7: คำนามประสมและสำนวนคงที่"
+            },
+            {
+              "id": "P5H-10",
+              "prompt": "The company plans to _______ its position in the Asian market.",
+              "options": [
+                "strong",
+                "strength",
+                "strengthen",
+                "strongly"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: to + verb → strengthen (ทำให้แข็งแกร่ง suffix -en) / A adj. / B noun / D adverb\n💡 เทคนิค T8: suffix ที่ทำให้เป็น verb / gerund หลัง preposition"
+            },
+            {
+              "id": "P5H-11",
+              "prompt": "Thank you for _______ the report so quickly.",
+              "options": [
+                "review",
+                "reviewing",
+                "reviewer",
+                "reviewed"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: หลัง preposition for ที่มีกรรมตาม → V-ing / A, D ใช้หลัง for แล้วมีกรรมตามไม่ได้ / C คน\n💡 เทคนิค T8: suffix ที่ทำให้เป็น verb / gerund หลัง preposition"
+            },
+            {
+              "id": "P5H-12",
+              "prompt": "Many _______ have asked for more flexible working hours.",
+              "options": [
+                "employees",
+                "employ",
+                "employment",
+                "employer"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: Many + คำนามพหูพจน์ / C นับไม่ได้และไม่ใช่คน / D เอกพจน์ / B verb\n💡 เทคนิค T2: คน หรือ สิ่ง?"
+            },
+            {
+              "id": "P5H-13",
+              "prompt": "It would be _______ to book the tickets early because the concert is very popular.",
+              "options": [
+                "sensitive",
+                "sense",
+                "sensible",
+                "sensibly"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: sensible = สมเหตุสมผล / A sensitive = อ่อนไหว (adj. แต่ผิดความหมาย) / B noun / D adverb\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-14",
+              "prompt": "Ms. Hana and Mr. Kenji returned to their _______ offices after the meeting.",
+              "options": [
+                "respect",
+                "respectful",
+                "respectfully",
+                "respective"
+              ],
+              "answer": 3,
+              "explanation": "[ยาก] (D) ถูก: respective = ของแต่ละคน / B respectful = สุภาพ (adj. แต่ผิดความหมาย) / A noun, verb / C adverb\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-15",
+              "prompt": "Our company offers _______ prices for students and senior citizens.",
+              "options": [
+                "reduced",
+                "reduce",
+                "reducing",
+                "reduction"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: reduced prices = ราคาที่ถูกลด (V3 ทำหน้าที่ adj.) / C -ing แปลว่าราคาที่กำลังลดสิ่งอื่น / B verb / D noun\n💡 เทคนิค T3: -ing ทำให้รู้สึก / -ed รู้สึกหรือถูกกระทำ"
+            },
+            {
+              "id": "P5H-16",
+              "prompt": "The manager has _______ approved the budget for the new project.",
+              "options": [
+                "final",
+                "finally",
+                "finalize",
+                "finality"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: adverb แทรกระหว่าง has กับ V3 / A adj. / C verb / D noun\n💡 เทคนิค T4: adverb ขยายได้มากกว่า verb"
+            },
+            {
+              "id": "P5H-17",
+              "prompt": "The guide is written in simple English, so it is _______ even to beginners.",
+              "options": [
+                "comprehend",
+                "comprehensive",
+                "comprehensible",
+                "comprehension"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: comprehensible = เข้าใจได้ / B comprehensive = ครอบคลุม (adj. แต่ผิดความหมาย) / A verb / D noun\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-18",
+              "prompt": "The store sells a wide _______ of kitchen products.",
+              "options": [
+                "vary",
+                "various",
+                "variously",
+                "variety"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: a wide variety of = หลากหลาย (หลัง a + adj. ต้องเป็น noun) / B adj. หลอกเพราะความหมายใกล้ / A verb / C adverb\n💡 เทคนิค T7: คำนามประสมและสำนวนคงที่"
+            },
+            {
+              "id": "P5H-19",
+              "prompt": "Working with children is a very _______ experience.",
+              "options": [
+                "rewarding",
+                "reward",
+                "rewarded",
+                "rewardingly"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: rewarding = ให้ความอิ่มใจ (สิ่งที่ทำให้รู้สึก → -ing) / C -ed ใช้กับคนที่ได้รับรางวัล / B noun / D adverb\n💡 เทคนิค T3: -ing ทำให้รู้สึก / -ed รู้สึกหรือถูกกระทำ"
+            },
+            {
+              "id": "P5H-20",
+              "prompt": "Thailand's eastern region is an important _______ area with many factories.",
+              "options": [
+                "industry",
+                "industrious",
+                "industrial",
+                "industrially"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: industrial = เกี่ยวกับอุตสาหกรรม / B industrious = ขยัน (ใช้กับคน) / A noun / D adverb\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-21",
+              "prompt": "Careful _______ is the key to a successful job interview.",
+              "options": [
+                "prepare",
+                "preparation",
+                "prepared",
+                "preparatory"
+              ],
+              "answer": 1,
+              "explanation": "[ปานกลาง] (B) ถูก: adj. Careful + noun ทำหน้าที่ประธาน / A verb / C, D adj.\n💡 เทคนิค T7: คำนามประสมและสำนวนคงที่"
+            },
+            {
+              "id": "P5H-22",
+              "prompt": "All rooms at the resort are _______ booked during the New Year holiday.",
+              "options": [
+                "full",
+                "fuller",
+                "fullness",
+                "fully"
+              ],
+              "answer": 3,
+              "explanation": "[ปานกลาง] (D) ถูก: fully booked = เต็ม (adverb ขยาย V3) / A, B adj. / C noun\n💡 เทคนิค T4: adverb ขยายได้มากกว่า verb"
+            },
+            {
+              "id": "P5H-23",
+              "prompt": "Mr. Carlos was hired as the new _______ of the sales department.",
+              "options": [
+                "supervisor",
+                "supervise",
+                "supervision",
+                "supervisory"
+              ],
+              "answer": 0,
+              "explanation": "[ปานกลาง] (A) ถูก: จ้างมาเป็น \"คน\" → supervisor / C การควบคุม (ไม่ใช่คน) / B verb / D adj.\n💡 เทคนิค T2: คน หรือ สิ่ง?"
+            },
+            {
+              "id": "P5H-24",
+              "prompt": "Online shopping has become increasingly _______ among older customers.",
+              "options": [
+                "popularity",
+                "popularly",
+                "popular",
+                "popularize"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: become + (adverb) + adj. / B adverb หลอกเพราะมี increasingly นำหน้า / A noun / D verb\n💡 เทคนิค T5: linking verb + adjective"
+            },
+            {
+              "id": "P5H-25",
+              "prompt": "The _______ of a new manager is expected next week.",
+              "options": [
+                "appoint",
+                "appointment",
+                "appointed",
+                "appoints"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: The + noun + of / A, D verb / C V3 ไม่มีคำนามตามหลัง\n💡 เทคนิค T7: คำนามประสมและสำนวนคงที่"
+            },
+            {
+              "id": "P5H-26",
+              "prompt": "The extra training made the new staff more _______ in their work.",
+              "options": [
+                "effect",
+                "effectively",
+                "effectiveness",
+                "effective"
+              ],
+              "answer": 3,
+              "explanation": "[ยาก] (D) ถูก: make + กรรม + adj. (more effective) / B adverb หลอกเพราะอยู่หลังกริยา / A, C noun\n💡 เทคนิค T5: linking verb + adjective"
+            },
+            {
+              "id": "P5H-27",
+              "prompt": "_______, the flight to Tokyo has been canceled due to bad weather.",
+              "options": [
+                "Fortune",
+                "Unfortunate",
+                "Unfortunately",
+                "Misfortune"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: adverb ขยายทั้งประโยค ตามด้วยจุลภาค / B adj. / A, D noun\n💡 เทคนิค T4: adverb ขยายได้มากกว่า verb"
+            },
+            {
+              "id": "P5H-28",
+              "prompt": "The company is looking for an _______ engineer with at least five years in the industry.",
+              "options": [
+                "experienced",
+                "experience",
+                "experiencing",
+                "experiential"
+              ],
+              "answer": 0,
+              "explanation": "[ยาก] (A) ถูก: experienced = มีประสบการณ์ (adj. หน้า noun) / B noun / C V-ing / D experiential = เกิดจากประสบการณ์ (ใช้กับการเรียนรู้ ไม่ใช่คน)\n💡 เทคนิค T6: คำคู่หน้าตาคล้าย ตัดสินด้วยความหมาย"
+            },
+            {
+              "id": "P5H-29",
+              "prompt": "The museum is easily _______ by public transportation.",
+              "options": [
+                "access",
+                "accessible",
+                "accessibly",
+                "accessibility"
+              ],
+              "answer": 1,
+              "explanation": "[ยาก] (B) ถูก: be + (adverb) + adj. accessible = เดินทางไปถึงได้ / A noun, verb / C adverb / D noun\n💡 เทคนิค T5: linking verb + adjective"
+            },
+            {
+              "id": "P5H-30",
+              "prompt": "We need to _______ our old paper files so that staff can search them on the computer.",
+              "options": [
+                "digital",
+                "digitally",
+                "digitize",
+                "digitization"
+              ],
+              "answer": 2,
+              "explanation": "[ยาก] (C) ถูก: to + verb → digitize (แปลงเป็นดิจิทัล suffix -ize) / A adj. / B adverb / D noun\n💡 เทคนิค T8: suffix ที่ทำให้เป็น verb / gerund หลัง preposition"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
