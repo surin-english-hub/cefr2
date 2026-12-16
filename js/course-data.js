@@ -62,6 +62,32 @@ window.COURSE = {
   /* ---------- Placement Test (Pretest / Posttest) ----------
      show: true = แสดงการ์ดบนหน้าแรก · false = ซ่อนจากหน้าแรก (ยังอยู่ในหน้าสัปดาห์ 1, 15 และ Quizzes)
      การเปิด-ปิดห้องสอบจริงควบคุมที่ exam_open ใน Google Sheet — ห้ามใส่ access code ในไฟล์นี้ */
+  /* ประกาศแบบทดสอบย่อย — ใส่แค่ลิงก์ห้องสอบ ห้ามใส่รหัสเข้าห้องสอบ ข้อสอบ หรือเฉลย
+     หลังสอบ: ตั้ง show: false หรือเปลี่ยน done: true เพื่อเอาปุ่มออก */
+  quizNotice: {
+    show: true,
+    done: false,
+    title: "Quiz 1",
+    week: 3,
+    when: "พฤหัสบดี 17 ธ.ค. 2569 · สอบในคาบเรียน ห้องคอมพิวเตอร์ · 30 ข้อ 25 นาที",
+    url: "https://script.google.com/macros/s/AKfycbyZTZSSKTPpbO_6YnkH6S31A2I0uQhHZJzexcqJu-4wsR6_5hQzIf00ve4cBXEmsa3n/exec",
+    scope: "Listening Part 2 คำถาม Wh- (12 ข้อ) · Word Form (6) · Verb Tenses (8) · คำศัพท์สัปดาห์ 3 (4)",
+    steps: [
+      "นำหูฟังมาด้วย · เสียงแต่ละข้อเล่นได้ 2 ครั้ง",
+      "พิมพ์รหัสนักศึกษาแบบมีขีด เช่น 68232310007-0 · รหัสเข้าห้องสอบอาจารย์แจ้งในห้อง",
+      "หน้าห้องสอบจะขึ้นชื่อ \"แบบทดสอบวัดระดับภาษาอังกฤษ (CEFR)\" เพราะใช้ระบบเดียวกับ Pretest ใช้ห้องนี้ได้เลย",
+      "ทำให้ครบ 3 ส่วน: Listening 12 · Grammar 14 · Vocabulary 4"
+    ],
+    review: [
+      { title: "Part 2 Wh- (12 ข้อ)", href: "practice/#/practice/week-03-part2" },
+      { title: "Word Form (30 ข้อ)", href: "practice/#/practice/week-02-part5" },
+      { title: "Word Form ระดับยาก", href: "practice/#/practice/week-02-part5-hard" },
+      { title: "Verb Tenses (30 ข้อ)", href: "practice/#/practice/week-03-part5" },
+      { title: "คำศัพท์ (10 ข้อ)", href: "practice/#/practice/week-03-vocab" },
+      { title: "การ์ดคำศัพท์", href: "vocab.html?w=3" }
+    ]
+  },
+
   placement: {
     show: true,
     url: "https://script.google.com/macros/s/AKfycbyZTZSSKTPpbO_6YnkH6S31A2I0uQhHZJzexcqJu-4wsR6_5hQzIf00ve4cBXEmsa3n/exec",

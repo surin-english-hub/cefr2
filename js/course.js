@@ -121,6 +121,23 @@
       "</div></article>";
   }
 
+  /* ---------- quiz notice ---------- */
+  function quizCard() {
+    var Q = C.quizNotice;
+    if (!Q || !Q.show) return "";
+    var steps = "", rev = "";
+    for (var i = 0; i < Q.steps.length; i++) steps += "<li>" + esc(Q.steps[i]) + "</li>";
+    for (var j = 0; j < Q.review.length; j++) rev += '<a class="chip" href="' + esc(Q.review[j].href) + '">' + esc(Q.review[j].title) + "</a>";
+    var btn = Q.done ? '<span class="pill">สอบแล้ว</span>'
+      : '<a class="btn primary" href="' + esc(Q.url) + '" target="_blank" rel="noopener">เข้าห้องสอบ ' + esc(Q.title) + " ↗</a>";
+    return '<section class="card pt-card quiz-card"><div class="pt-head"><div><span class="pill">📢 แบบทดสอบย่อย</span>' +
+      "<h3>" + esc(Q.title) + '</h3><p class="muted small">' + esc(Q.when) + "</p></div>" + btn + "</div>" +
+      '<p class="small"><b>ขอบเขต:</b> ' + esc(Q.scope) + "</p>" +
+      (Q.done ? "" : '<ol class="pt-steps">' + steps + "</ol>") +
+      '<p class="small"><b>ทบทวนก่อนสอบ:</b></p><div class="chips">' + rev + "</div>" +
+      (Q.done ? "" : '<p class="muted small">ห้องสอบเปิดเฉพาะเวลาที่อาจารย์กำหนด ถ้าขึ้นว่าปิดอยู่ ให้รอสัญญาณจากอาจารย์</p>') + "</section>";
+  }
+
   /* ---------- placement test card ---------- */
   function placementCard() {
     var P = C.placement;
@@ -197,6 +214,7 @@
         '<a class="card plan-card" href="plan.html"><span class="pill">16 สัปดาห์</span><h3>สารบัญแผนการเรียน</h3>' +
         '<p class="muted">หัวข้อรายสัปดาห์ โครง handout บทในหนังสือ และกำหนดส่งงาน</p><span class="go">เปิดแผนการเรียน →</span></a>' +
       "</section>" +
+      quizCard() +
       (C.placement && C.placement.show ? placementCard() : "") +
       '<section class="tiles">' + tileHtml + "</section>" +
 
@@ -272,6 +290,7 @@
         '<div class="card"><span class="pill">L · Listening</span><p>' + esc(w.L) + "</p></div>" +
         '<div class="card"><span class="pill">R · Grammar / Reading / Writing</span><p>' + esc(w.R) + "</p></div>" +
       "</section>" +
+      (C.quizNotice && C.quizNotice.week === w.n ? quizCard() : "") +
       (placementWeek(w.n) ? placementCard() : "") +
       '<section class="block"><h2>สื่อประจำสัปดาห์</h2><div class="mats">' +
         mat("handout", "📄", "Handout") + mat("slides", "🖥️", "สไลด์") + mat("worksheet", "📝", "ใบงาน") + mat("practice", "🎧", "ฝึกบนเว็บ") + mat("vocab", "🗂️", "การ์ดคำศัพท์") +
@@ -302,7 +321,7 @@
       : "";
     $("#app").innerHTML =
       '<section class="hero small-hero"><p class="eyebrow">' + esc(C.code) + "</p><h1>" + esc(s.title) + "</h1>" +
-      '<p class="lead">' + esc(s.sub) + "</p></section>" + (key === "quizzes" ? placementCard() : "") + note + '<div class="groups">' + groups + "</div>";
+      '<p class="lead">' + esc(s.sub) + "</p></section>" + (key === "quizzes" ? quizCard() + placementCard() : "") + note + '<div class="groups">' + groups + "</div>";
   }
 
   renderChrome();

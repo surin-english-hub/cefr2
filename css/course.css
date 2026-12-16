@@ -254,3 +254,9 @@ details ol { margin: 8px 0 0; padding-left: 1.4em; }
 .vc-known td { color: var(--muted); }
 .vc-known td:first-child b::after { content: " ✓"; color: var(--ok); }
 @media (max-width: 600px) { .vc-tools label, .vc-tools select { width: 100%; margin-left: 0; } .vc-card { height: 340px; } .vc-progress { margin-left: 0; } .vc-row { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---------- quiz notice ---------- */
+.quiz-card { border-color: var(--brand); border-width: 2px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+.chip { display: inline-block; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--brand); text-decoration: none; font-size: .9rem; }
+.chip:hover { border-color: var(--brand); }
