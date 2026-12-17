@@ -122,20 +122,41 @@
   }
 
   /* ---------- quiz notice ---------- */
+  function bkkToday() {
+    // วันที่ปัจจุบันตามเวลาไทย (UTC+7) ในรูป YYYY-MM-DD
+    var t = new Date(Date.now() + 7 * 3600 * 1000);
+    return t.toISOString().slice(0, 10);
+  }
+  function quizStatus(Q) {
+    if (Q.done) return { key: "done", days: 0 };
+    if (!Q.date) return { key: "soon", days: null };
+    var today = bkkToday();
+    if (today === Q.date) return { key: "today", days: 0 };
+    var diff = Math.round((Date.parse(Q.date) - Date.parse(today)) / 86400000);
+    return diff > 0 ? { key: "soon", days: diff } : { key: "done", days: 0 };
+  }
   function quizCard() {
     var Q = C.quizNotice;
     if (!Q || !Q.show) return "";
+    var st = quizStatus(Q);
     var steps = "", rev = "";
     for (var i = 0; i < Q.steps.length; i++) steps += "<li>" + esc(Q.steps[i]) + "</li>";
     for (var j = 0; j < Q.review.length; j++) rev += '<a class="chip" href="' + esc(Q.review[j].href) + '">' + esc(Q.review[j].title) + "</a>";
-    var btn = Q.done ? '<span class="pill">สอบแล้ว</span>'
-      : '<a class="btn primary" href="' + esc(Q.url) + '" target="_blank" rel="noopener">เข้าห้องสอบ ' + esc(Q.title) + " ↗</a>";
-    return '<section class="card pt-card quiz-card"><div class="pt-head"><div><span class="pill">📢 แบบทดสอบย่อย</span>' +
-      "<h3>" + esc(Q.title) + '</h3><p class="muted small">' + esc(Q.when) + "</p></div>" + btn + "</div>" +
+    var badge = st.key === "today" ? '<span class="qz-live"><span class="qz-dot"></span>วันนี้สอบ</span>'
+      : st.key === "soon" ? '<span class="qz-soon">' + (st.days === null ? "เร็ว ๆ นี้" : st.days === 1 ? "พรุ่งนี้สอบ" : "อีก " + st.days + " วัน") + "</span>"
+      : '<span class="qz-donebadge">✓ สอบแล้ว</span>';
+    var btn = st.key === "done" ? ""
+      : '<a class="btn primary qz-btn' + (st.key === "today" ? " glow" : "") + '" href="' + esc(Q.url) + '" target="_blank" rel="noopener">เข้าห้องสอบ ' + esc(Q.title) + " ↗</a>";
+    return '<section class="card quiz-card qz-' + st.key + '">' +
+      '<div class="qz-top"><span class="pill">📢 แบบทดสอบย่อย</span>' + badge + "</div>" +
+      '<div class="pt-head"><div><h3 class="qz-title">' + esc(Q.title) + "</h3>" +
+      '<p class="qz-date">' + esc(Q.dateLabel || "") + "</p>" +
+      '<p class="muted small">' + esc(Q.when) + "</p></div>" + btn + "</div>" +
       '<p class="small"><b>ขอบเขต:</b> ' + esc(Q.scope) + "</p>" +
-      (Q.done ? "" : '<ol class="pt-steps">' + steps + "</ol>") +
-      '<p class="small"><b>ทบทวนก่อนสอบ:</b></p><div class="chips">' + rev + "</div>" +
-      (Q.done ? "" : '<p class="muted small">ห้องสอบเปิดเฉพาะเวลาที่อาจารย์กำหนด ถ้าขึ้นว่าปิดอยู่ ให้รอสัญญาณจากอาจารย์</p>') + "</section>";
+      (st.key === "done" ? "" : '<ol class="pt-steps">' + steps + "</ol>") +
+      '<p class="small"><b>' + (st.key === "done" ? "ทบทวนเนื้อหา Quiz 1:" : "ทบทวนก่อนสอบ:") + '</b></p><div class="chips">' + rev + "</div>" +
+      (st.key === "done" ? "" : '<p class="muted small">ห้องสอบเปิดเฉพาะเวลาที่อาจารย์กำหนด ถ้าขึ้นว่าปิดอยู่ ให้รอสัญญาณจากอาจารย์ · ถ้ากดเข้าสู่ระบบแล้วไม่ไป ให้เปิดลิงก์ในหน้าต่างไม่ระบุตัวตน (Ctrl+Shift+N)</p>') +
+      "</section>";
   }
 
   /* ---------- placement test card ---------- */

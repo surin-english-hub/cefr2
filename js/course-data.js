@@ -69,7 +69,9 @@ window.COURSE = {
     done: false,
     title: "Quiz 1",
     week: 3,
-    when: "พฤหัสบดี 17 ธ.ค. 2569 · สอบในคาบเรียน ห้องคอมพิวเตอร์ · 30 ข้อ 25 นาที",
+    date: "2026-12-17",            // วันสอบ (YYYY-MM-DD) การ์ดจะเปลี่ยนสถานะเองตามวันที่
+    dateLabel: "พฤหัสบดี 17 ธ.ค. 2569",
+    when: "สอบในคาบเรียน · ห้องคอมพิวเตอร์ · 30 ข้อ 25 นาที",
     url: "https://script.google.com/macros/s/AKfycbyZTZSSKTPpbO_6YnkH6S31A2I0uQhHZJzexcqJu-4wsR6_5hQzIf00ve4cBXEmsa3n/exec",
     scope: "Listening Part 2 คำถาม Wh- (12 ข้อ) · Word Form (6) · Verb Tenses (8) · คำศัพท์สัปดาห์ 3 (4)",
     steps: [
